@@ -5,7 +5,7 @@ This is a walkthrough with the goal of changing the nested comment margin to 40p
 When we write an override we should immediately second guess ourselves.  Think of an override as a thorn in your side.  Why?  Because they are deviations from the framework.  They are not generic and we're saying "this element should deviate from the consistency of the rest of our framework."  This will likely be necessary at some point, but it should be the last resort and we should consider extending the framework instead.
 
 ## Prefer Variables
-Avoiding controlling elements at the component override level, it is more future proof to control them at 1) the site variable level then 2) the component's variable level.
+It is more future proof to control them at 1) the site variable level then 2) the component's variable level.
 
 You can check the component's *default definition* *.less file to find out *which* variable you should update.  You can check the component's *variable file* to see *what* the default variable value is:
 

@@ -43,4 +43,18 @@ Now that we know we want to update the `@nestedCommentsMargin`, we can check the
 29|    @nestedCommentsPadding: 1em 0em 1em 1em;
 ```
 
-Since, we want the nested comments to have a left margin of 40px, we'll set the margin to `0em 0em 0.5em **2.5em**`.  2.5em because our base is 16px, so 1em = 16px.  40/16 is 2.5, or 16px * 2.5em == 40px.  Semantic [uses `em` values](http://learnsemantic.com/preface/whats-different.html) so the entire interface can scale easily.
+## Update Our Theme Variables
+
+**Corresponding Variable File**
+
+```less
+// src/site/views/comment.variables
+//
+// this content below was copied from the 
+// default theme and updated to our desired values
+
+/* Nested Comment */
+@nestedCommentsMargin: 0em 0em 0.5em 2.5em;
+```
+
+Since we want the nested comments to have a left margin of 40px, we'll set the margin to `0em 0em 0.5em 2.5em`.  2.5em because our base is 16px, so 1em = 16px.  40/16 is 2.5, or 16px * 2.5em == 40px.  [Why em values](https://github.com/TechnologyAdvice/semantic-ta/wiki/Use-em-or-rem-Values)?!

@@ -1,6 +1,3 @@
-Semantic TA Theme
-=================
+### Checkout the pages ------------>
 
 Welcome to the semantic-ta wiki!
-
-Checkout the pages ------------>

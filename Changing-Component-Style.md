@@ -58,3 +58,15 @@ Now that we know we want to update the `@nestedCommentsMargin`, we can check the
 ```
 
 Since we want the nested comments to have a left margin of 40px, we'll set the margin to `0em 0em 0.5em 2.5em`.  2.5em because our base is 16px, so 1em = 16px.  40/16 is 2.5, or 16px * 2.5em == 40px.  [Why em values](https://github.com/TechnologyAdvice/semantic-ta/wiki/Use-em-or-rem-Values)?!
+
+## Use Variables Not Values
+
+When possible, instead of directly setting css property values, like `margin-left: 2.5em;` for nested comments, we want to set less variable values like `@nestedCommentsMargin: 0em 0em 0.5em 2.5em;`.
+
+**Why not values?**
+
+The first change is difficult to maintain and may break the layout of related components. This is because, often times multiple components rely on the values of related components to be a certain value.  By setting the css property value directly, the other components have no way of styling themselves relative to this new value.  Unless we update every component possibly relying on the new margin of Y, we have broken the layout. Because there is no way for one css rule to say "set my value to the same as .foo.bar margin-left", for example.  
+
+**Why use variables?**
+
+However, with a variable value, many rules _can_ share the same value.  This means components that are styled relative to the nested comment left margin will be automatically updated, because they use the same variable instead of a hard coded value.  This will ensure our components are styled correctly in relation to each other.  More importantly, that we have a maintainable framework.

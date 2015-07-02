@@ -33,14 +33,14 @@ When you need more flexibility than a component's `@transition` variables offer,
 ```
 
 ## Best Practices
-**Don't** transition `all` properties
+**Don't** transition `all` properties  
 **Do** explicitly list properties
 
-**Don't** hardcode durations, `0.2s`
+**Don't** hardcode durations, `0.2s`  
 **Do** use a, variable `@transitionDuration`
 
-**Don't** hardcode timing-functions, `ease-in`
-**Avoid** using "easing" variables directly, `@easeOutBack`
+**Don't** hardcode timing-functions, `ease-in`  
+**Avoid** using "easing" variables directly, `@easeOutBack`  
 **Do** use a "transition" easing variable, `@transitionEaseOut`
 
 **Bad**

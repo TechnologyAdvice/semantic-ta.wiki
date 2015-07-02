@@ -1,7 +1,7 @@
 # Transitions
 We've included a host of variables for creating flexible and maintainable transitions:
 
-**@ease*** - Custom easings not intended to be used directly but to set other "semantic" transitions.
+**@ease*** - Custom easings from easings.net.  Not intended to be used directly but to set other "semantic" transitions.
 
 **@transitionEase*** - Intended for direct use in transition values.  Including enter/leave for [authentic motion](http://www.google.com/design/spec/animation/authentic-motion.html#authentic-motion-mass-weight).
 

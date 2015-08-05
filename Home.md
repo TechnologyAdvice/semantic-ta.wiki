@@ -1,3 +1,1 @@
-### Checkout the pages ------------>
-
-Welcome to the semantic-ta wiki!
+This wiki has moved to the main [TapAnsible wiki](https://github.com/TechnologyAdvice/TAPAnsible/wiki).
